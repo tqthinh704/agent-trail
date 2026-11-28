@@ -12,7 +12,7 @@ In the checkout demo, the policy test passes after Claude fixes the cart and pas
 
 ## How we built it
 
-Python reads NUL-delimited Git numstat records so filenames and renames keep their original structure. The ingestion layer connects authors, co-authors, tasks, files, merge parents, reverts, and test evidence with parameterized Cypher. Relate stores the graph in one embedded `.rl` file. Verification traverses Git ancestry and follows the specific passing result's coverage edges. We export the same query results to a dependency-free SVG viewer, and agents can reuse the statements through Relate's read-only MCP tools.
+Python reads NUL-delimited Git numstat records so filenames and renames keep their original structure. The ingestion layer connects authors, co-authors, tasks, files, merge parents, reverts, and test evidence with parameterized Cypher. Relate stores the graph in one embedded `.rl` file. Verification traverses Git ancestry and follows the specific passing result's coverage edges. We export the same query results to a dependency-free SVG viewer that highlights the evidence behind each answer. Agents can call the same queries through Agent Trail's stdio MCP server, backed by Relate's read-only connection.
 
 ## Challenges
 

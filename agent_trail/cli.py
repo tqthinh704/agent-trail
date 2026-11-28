@@ -11,6 +11,7 @@ from .export import export
 from .graph import connect, ingest
 from .ingest_git import read_history, repo_root
 from .ingest_tests import read_reports
+from .mcp import serve
 from .queries import QUERIES, query_arguments, run_query
 
 
@@ -33,6 +34,7 @@ def parser():
 
     ask = commands.add_parser("ask", help="run a named query")
     ask.add_argument("query", choices=QUERIES)
+    ask.add_argument("--database", type=Path, help="single-file store")
     ask.add_argument("--file", help="repository-relative path")
     ask.add_argument("--task", help="task ID for the handoff query")
     ask.add_argument("--hops", type=int, default=3, help="blast radius graph hops, 1 to 4 (default 3)")
@@ -40,6 +42,9 @@ def parser():
 
     brief = commands.add_parser("brief", help="print the handoff JSON for a task")
     brief.add_argument("task")
+
+    mcp = commands.add_parser("mcp", help="serve read-only MCP tools over stdio")
+    mcp.add_argument("--database", type=Path, help="single-file store")
 
     dump = commands.add_parser("export", help="export graph and precomputed answers")
     dump.add_argument("--output", type=Path, help="destination JSON")
@@ -51,7 +56,7 @@ def parser():
 def main(argv=None):
     cli = parser()
     args = cli.parse_args(argv)
-    db_path = (args.db or DEFAULT_DB).resolve()
+    db_path = (getattr(args, "database", None) or args.db or DEFAULT_DB).resolve()
     try:
         if args.command == "ingest":
             root = repo_root(args.repo.resolve())
@@ -80,6 +85,9 @@ def main(argv=None):
                 print(json.dumps(rows[0] if rows else None, separators=(",", ":"), ensure_ascii=True))
                 return 0 if rows else 1
             print(json.dumps(rows, indent=2, ensure_ascii=True))
+        elif args.command == "mcp":
+            with connect(db_path, read_only=True) as db:
+                serve(db, sys.stdin.buffer, sys.stdout.buffer)
         else:
             demo = db_path == DEFAULT_DB.resolve()
             output = (args.output or ROOT / ("viewer/graph.json" if demo else "data/local-graph.json")).resolve()

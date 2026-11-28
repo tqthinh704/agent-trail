@@ -24,6 +24,7 @@
     <div id="load-status" role="status">Loading the graph…</div>
     <div id="workspace" class="workspace" hidden>
       <section class="canvas-card" aria-labelledby="graph-title">
+        <a class="skip-answer" href="#answer">Skip to answer results</a>
         <div class="graph-bar">
           <div>
             <h2 id="graph-title">Provenance graph</h2>
@@ -35,16 +36,31 @@
             <button id="reset" type="button">Reset</button>
           </div>
         </div>
-        <svg id="graph" viewBox="0 0 820 620" aria-label="Interactive provenance graph">
+        <div class="search-bar">
+          <form id="search-form" role="search" aria-label="Find a graph node">
+            <label class="sr-only" for="node-search">Find a file or agent</label>
+            <input id="node-search" type="search" placeholder="Find a file or agent" autocomplete="off"
+                   aria-controls="search-results">
+            <button type="submit">Focus</button>
+            <div id="search-results" hidden></div>
+            <span id="search-status" class="sr-only" role="status"></span>
+          </form>
+          <p id="path-status"><span class="path-swatch" aria-hidden="true"></span>Answer path</p>
+        </div>
+        <svg id="graph" viewBox="0 0 820 480" role="group" tabindex="0"
+             aria-label="Interactive provenance graph" aria-describedby="graph-hint">
           <defs>
             <marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3" viewBox="0 0 6 6">
-              <path d="M0 0 L6 3 L0 6 Z" fill="#d3ebe3"></path>
+              <path d="M0 0 L6 3 L0 6 Z" fill="#a9ecc4"></path>
+            </marker>
+            <marker id="selected-arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3" viewBox="0 0 6 6">
+              <path d="M0 0 L6 3 L0 6 Z" fill="#ffd18f"></path>
             </marker>
           </defs>
           <g id="viewport"></g>
         </svg>
-        <div id="legend" class="legend" aria-label="Node types"></div>
-        <p class="graph-hint">Select a node to follow its relationships. Drag the background to pan.</p>
+        <ul id="legend" class="legend" aria-label="Node counts by label"></ul>
+        <p class="graph-hint" id="graph-hint">Select a node to inspect its links. Drag or use the arrow keys on the graph to pan.</p>
       </section>
       <aside class="sidebar">
         <section class="card" aria-labelledby="answer-title">
@@ -56,10 +72,10 @@
             <span id="scope-title"></span>
             <select id="scope"></select>
           </label>
-          <div id="answer" aria-live="polite"></div>
+          <div id="answer" aria-live="polite" tabindex="0" role="region" aria-label="Answer results"></div>
           <details id="statement">
             <summary>View Cypher</summary>
-            <pre id="cypher"></pre>
+            <pre id="cypher" tabindex="0" aria-label="Cypher and parameters"></pre>
           </details>
         </section>
         <section id="inspection" class="card" aria-labelledby="inspection-title" hidden>
@@ -67,7 +83,7 @@
             <h2 id="inspection-title">Selected node</h2>
             <button id="clear" type="button">Clear</button>
           </div>
-          <div id="node-detail"></div>
+          <div id="node-detail" tabindex="0" role="region" aria-label="Selected node relationships"></div>
         </section>
       </aside>
     </div>

@@ -2,6 +2,18 @@
 
 Trace what coding agents changed, who picked up the work, and which tests backed it up.
 
+## Judge quickstart
+
+Use Python 3.10 or later and run the commands below from `agent-trail/` after cloning.
+
+```sh
+pip install relate-db
+python -m agent_trail ask unverified --database data/trail.rl
+open viewer/index.html
+```
+
+The CLI prints two files, `checkout/audit.py` and `checkout/notify.py`. The sample store and viewer export ship in the checkout. On Windows PowerShell, use `Start-Process viewer/index.html` for the third command. On Linux, use `xdg-open viewer/index.html`. In the viewer, choose `viewer/graph.json` if prompted.
+
 ## Use case
 
 When several agents work in one repository, a commit history tells you who contributed. Test reports tell you which runs passed. Agent Trail connects the two so a reviewer can find agent changes that still need evidence, and a new agent can pick up a task with the relevant commits, files, and failing tests in one compact brief.
@@ -30,19 +42,13 @@ Git ingestion reads the current `HEAD` ancestry in date order while keeping pare
 
 Coverage is inferred from Python imports and test-file naming, or supplied explicitly in the report. It is file-level evidence from a tested snapshot. When multiple changes touch a path on different branches, the date-ordered log breaks ties. The trust score gives any recorded revert precedence, then counts a commit as verified once each of its touched files has passing evidence. “Who to ask” counts touches and attributed passing runs in the last 20 commits, with two points per passing run and one per touch. The handoff shows up to eight commits, fifteen files, and eight unresolved failures.
 
-## Setup and run
+## Explore the demo
 
-From `agent-trail/` with Python 3.10+ and Git on your path:
+Select a question to highlight its evidence path. Choose a file or task where available, or select any result to see its links. Use **Find a file or agent** to center the graph on a node. **View Cypher** shows the statement and parameters.
 
-```sh
-pip install relate-db==1.4.0
-python -m agent_trail ask unverified
-python -m http.server 8000 --bind 127.0.0.1 --directory viewer
-```
+To load the bundled export automatically, run `python -m http.server 8000 --bind 127.0.0.1 --directory viewer` and open [the local viewer](http://127.0.0.1:8000/).
 
-Open [the viewer](http://127.0.0.1:8000/). Select one of the five questions, change its file or task, and click a result or graph node to see its links. **View Cypher** reveals the statement and parameters. You can also open `viewer/index.html` directly and select `viewer/graph.json` when prompted.
-
-With the bundled database, the first query shows `checkout/audit.py` and `checkout/notify.py`. To try the other queries in the terminal:
+The commands below run the other queries from `agent-trail/`.
 
 ```sh
 python -m agent_trail ask blast-radius --file checkout/cart.py --hops 3
@@ -53,7 +59,7 @@ python -m agent_trail ask trust
 
 `ask` and `brief` print the executed Cypher and parameters to stderr. Their stdout is JSON. `ask handoff --task TRAIL-303` exposes the same brief as a query result list.
 
-To regenerate the sample history from a fresh checkout and re-ingest it:
+With Git on your path, you can regenerate the sample history and re-ingest it.
 
 ```sh
 python scripts/make_demo_repo.py
@@ -90,9 +96,62 @@ Optional report metadata includes `finished_at` (ISO 8601 with timezone or Unix 
 
 `data/trail.rl` is the bundled Relate store for the synthetic demo. `viewer/graph.json` is its static export with the graph and precomputed answers. The generated Git repo and reports live under the ignored `demo/sample-repo/` directory. Local stores and default local exports live under ignored `data/` paths. For example, `python -m agent_trail --db data/local.rl export --file README.md` writes `data/local-graph.json`.
 
-## MCP for agents
+## Use it from an agent
 
-Once the separate Relate CLI is installed, launch the stdio server from `agent-trail/` after ingestion:
+Start the Python MCP server from `agent-trail/`. It uses stdio and MCP protocol version `2025-06-18`.
+
+```sh
+python -m agent_trail mcp --database data/trail.rl
+```
+
+The server exposes `unverified_changes`, `blast_radius(path, hops=3)`, `who_to_ask(path)`, `handoff_brief(task)`, `agent_trust`, and `run_cypher(query, params={})`. Each successful call returns JSON text containing `answer`, `statement`, and `parameters`. Relate's native read-only open mode enforces write refusal, including for raw Cypher. The entry was tested with `relate-db` 1.4.0.
+
+In these examples, replace `/absolute/path/to/agent-trail` with the absolute path to this directory. If Relate is installed in a virtual environment, set `command` to that environment's Python executable.
+
+### Claude Code
+
+Save the configuration below as the project's `.mcp.json`.
+
+```json
+{
+  "mcpServers": {
+    "agent-trail": {
+      "command": "python",
+      "args": ["-m", "agent_trail", "mcp", "--database", "/absolute/path/to/agent-trail/data/trail.rl"],
+      "env": { "PYTHONPATH": "/absolute/path/to/agent-trail" }
+    }
+  }
+}
+```
+
+### Codex
+
+Add the server below to `config.toml`.
+
+```toml
+[mcp_servers.agent-trail]
+command = "python"
+args = ["-m", "agent_trail", "mcp", "--database", "data/trail.rl"]
+cwd = "/absolute/path/to/agent-trail"
+```
+
+### Cursor
+
+Save the configuration below as the project's `.cursor/mcp.json`.
+
+```json
+{
+  "mcpServers": {
+    "agent-trail": {
+      "command": "python",
+      "args": ["-m", "agent_trail", "mcp", "--database", "/absolute/path/to/agent-trail/data/trail.rl"],
+      "env": { "PYTHONPATH": "/absolute/path/to/agent-trail" }
+    }
+  }
+}
+```
+
+The official Relate CLI also supports `relate serve --mcp stdio`.
 
 ```sh
 relate serve --mcp stdio --database data/trail.rl --read-only
@@ -104,4 +163,4 @@ Configure the host to launch that command and use its `get_schema` and `read_cyp
 python -m agent_trail ask handoff --task TRAIL-303 --mcp
 ```
 
-The command prints the `statement` and `parameters` object to pass as `read_cypher` arguments. Python hosts can call `agent_trail.queries.query_arguments()` for any of the same five queries or `answer()` with a read-only connection. The Python package provides the embedded client. Starting the MCP transport requires the separate Relate CLI.
+The command prints the `statement` and `parameters` object to pass as `read_cypher` arguments. Python hosts can call `agent_trail.queries.query_arguments()` for any of the same five queries or `answer()` with a read-only connection.
