@@ -1,0 +1,8 @@
+.relate-docs/
+__pycache__/
+.venv/
+.pytest_cache/
+demo/sample-repo/
+data/*
+!data/trail.rl
+

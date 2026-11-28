@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Agent Trail — Provenance Explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="identity">
+      <span class="mark" aria-hidden="true">⌘</span>
+      <div>
+        <h1>Agent Trail</h1>
+        <p>Trace Git changes to the agents and tests behind them.</p>
+      </div>
+    </div>
+    <span id="dataset" class="dataset" hidden></span>
+  </header>
+  <main>
+    <nav id="questions" aria-label="Provenance questions"></nav>
+    <div id="load-status" role="status">Loading the graph…</div>
+    <div id="workspace" class="workspace" hidden>
+      <section class="canvas-card" aria-labelledby="graph-title">
+        <div class="graph-bar">
+          <div>
+            <h2 id="graph-title">Provenance graph</h2>
+            <p id="counts"></p>
+          </div>
+          <div class="zoom" aria-label="Graph controls">
+            <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+            <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+            <button id="reset" type="button">Reset</button>
+          </div>
+        </div>
+        <svg id="graph" viewBox="0 0 820 620" aria-label="Interactive provenance graph">
+          <defs>
+            <marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3" viewBox="0 0 6 6">
+              <path d="M0 0 L6 3 L0 6 Z" fill="#d3ebe3"></path>
+            </marker>
+          </defs>
+          <g id="viewport"></g>
+        </svg>
+        <div id="legend" class="legend" aria-label="Node types"></div>
+        <p class="graph-hint">Select a node to follow its relationships. Drag the background to pan.</p>
+      </section>
+      <aside class="sidebar">
+        <section class="card" aria-labelledby="answer-title">
+          <div class="answer-head">
+            <h2 id="answer-title"></h2>
+            <p id="answer-description"></p>
+          </div>
+          <label id="scope-label" hidden>
+            <span id="scope-title"></span>
+            <select id="scope"></select>
+          </label>
+          <div id="answer" aria-live="polite"></div>
+          <details id="statement">
+            <summary>View Cypher</summary>
+            <pre id="cypher"></pre>
+          </details>
+        </section>
+        <section id="inspection" class="card" aria-labelledby="inspection-title" hidden>
+          <div class="answer-head inspect-head">
+            <h2 id="inspection-title">Selected node</h2>
+            <button id="clear" type="button">Clear</button>
+          </div>
+          <div id="node-detail"></div>
+        </section>
+      </aside>
+    </div>
+    <section id="load-file" class="card fallback" hidden>
+      <h2>Open an export</h2>
+      <p>Choose the bundled <code>viewer/graph.json</code> or another Agent Trail export.</p>
+      <input id="file-input" type="file" accept=".json,application/json" aria-label="Agent Trail graph JSON">
+    </section>
+  </main>
+</body>
+</html>

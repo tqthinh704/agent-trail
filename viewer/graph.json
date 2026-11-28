@@ -1,0 +1,2434 @@
+{
+  "version": 1,
+  "demo": true,
+  "nodes": [
+    {
+      "id": "Agent:agent:claude",
+      "key": "agent:claude",
+      "kind": "Agent",
+      "props": {
+        "email": "",
+        "key": "agent:claude",
+        "kind": "Agent",
+        "name": "Claude"
+      }
+    },
+    {
+      "id": "Agent:agent:codex",
+      "key": "agent:codex",
+      "kind": "Agent",
+      "props": {
+        "email": "",
+        "key": "agent:codex",
+        "kind": "Agent",
+        "name": "Codex"
+      }
+    },
+    {
+      "id": "Agent:agent:copilot",
+      "key": "agent:copilot",
+      "kind": "Agent",
+      "props": {
+        "email": "",
+        "key": "agent:copilot",
+        "kind": "Agent",
+        "name": "Copilot"
+      }
+    },
+    {
+      "id": "Commit:0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "key": "0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "0c3b2f605fa7061e516abffb5e539908690c9a8f",
+        "merge": false,
+        "ordinal": 7,
+        "sha": "0c3b2f605fa7061e516abffb5e539908690c9a8f",
+        "subject": "Revert \"[TRAIL-404] Experiment with deferred billing\"",
+        "time": 1775470800
+      }
+    },
+    {
+      "id": "Commit:32f9293a6bd778f08298cffed416d53a05d5a4b6",
+      "key": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+        "merge": false,
+        "ordinal": 4,
+        "sha": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+        "subject": "[TRAIL-201] Wire cart to the policy gate",
+        "time": 1775469000
+      }
+    },
+    {
+      "id": "Commit:77a655897101fabd5f7cb0e346ff40cd80860157",
+      "key": "77a655897101fabd5f7cb0e346ff40cd80860157",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "77a655897101fabd5f7cb0e346ff40cd80860157",
+        "merge": false,
+        "ordinal": 1,
+        "sha": "77a655897101fabd5f7cb0e346ff40cd80860157",
+        "subject": "[TRAIL-100] Seed billing",
+        "time": 1775467200
+      }
+    },
+    {
+      "id": "Commit:9398bf01264c5409656889cc6a1c8115367267c2",
+      "key": "9398bf01264c5409656889cc6a1c8115367267c2",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "9398bf01264c5409656889cc6a1c8115367267c2",
+        "merge": false,
+        "ordinal": 6,
+        "sha": "9398bf01264c5409656889cc6a1c8115367267c2",
+        "subject": "[TRAIL-404] Experiment with deferred billing",
+        "time": 1775470200
+      }
+    },
+    {
+      "id": "Commit:acd825438440a8275c95093c98563d89c2462bc2",
+      "key": "acd825438440a8275c95093c98563d89c2462bc2",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "acd825438440a8275c95093c98563d89c2462bc2",
+        "merge": true,
+        "ordinal": 8,
+        "sha": "acd825438440a8275c95093c98563d89c2462bc2",
+        "subject": "[TRAIL-201] Merge checkout policy",
+        "time": 1775471400
+      }
+    },
+    {
+      "id": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "key": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+        "merge": false,
+        "model": "gpt-6.2-sol",
+        "ordinal": 3,
+        "sha": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+        "subject": "[TRAIL-201] Add account policy gate",
+        "time": 1775468400
+      }
+    },
+    {
+      "id": "Commit:bbadd0320e8f670961f08c67ef583eceaaa00d44",
+      "key": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+        "merge": false,
+        "ordinal": 5,
+        "sha": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+        "subject": "[TRAIL-303] Route receipts to the new topic",
+        "time": 1775469600
+      }
+    },
+    {
+      "id": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "key": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+        "merge": false,
+        "ordinal": 0,
+        "sha": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+        "subject": "[TRAIL-100] Seed checkout service",
+        "time": 1775466600
+      }
+    },
+    {
+      "id": "Commit:dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+      "key": "dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+        "merge": false,
+        "model": "gpt-6.2-sol",
+        "ordinal": 9,
+        "sha": "dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+        "subject": "[TRAIL-201] Add checkout audit event",
+        "time": 1775472000
+      }
+    },
+    {
+      "id": "Commit:f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "key": "f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "kind": "Commit",
+      "props": {
+        "active": true,
+        "key": "f8dcffd117ba3d833b0f1582d1764e6127963e30",
+        "merge": false,
+        "ordinal": 2,
+        "sha": "f8dcffd117ba3d833b0f1582d1764e6127963e30",
+        "subject": "[TRAIL-100] Seed receipts",
+        "time": 1775467800
+      }
+    },
+    {
+      "id": "File:.gitignore",
+      "key": ".gitignore",
+      "kind": "File",
+      "props": {
+        "key": ".gitignore",
+        "path": ".gitignore"
+      }
+    },
+    {
+      "id": "File:checkout/__init__.py",
+      "key": "checkout/__init__.py",
+      "kind": "File",
+      "props": {
+        "key": "checkout/__init__.py",
+        "path": "checkout/__init__.py"
+      }
+    },
+    {
+      "id": "File:checkout/audit.py",
+      "key": "checkout/audit.py",
+      "kind": "File",
+      "props": {
+        "key": "checkout/audit.py",
+        "path": "checkout/audit.py"
+      }
+    },
+    {
+      "id": "File:checkout/billing.py",
+      "key": "checkout/billing.py",
+      "kind": "File",
+      "props": {
+        "key": "checkout/billing.py",
+        "path": "checkout/billing.py"
+      }
+    },
+    {
+      "id": "File:checkout/cart.py",
+      "key": "checkout/cart.py",
+      "kind": "File",
+      "props": {
+        "key": "checkout/cart.py",
+        "path": "checkout/cart.py"
+      }
+    },
+    {
+      "id": "File:checkout/notify.py",
+      "key": "checkout/notify.py",
+      "kind": "File",
+      "props": {
+        "key": "checkout/notify.py",
+        "path": "checkout/notify.py"
+      }
+    },
+    {
+      "id": "File:checkout/policy.py",
+      "key": "checkout/policy.py",
+      "kind": "File",
+      "props": {
+        "key": "checkout/policy.py",
+        "path": "checkout/policy.py"
+      }
+    },
+    {
+      "id": "File:tests/__init__.py",
+      "key": "tests/__init__.py",
+      "kind": "File",
+      "props": {
+        "key": "tests/__init__.py",
+        "path": "tests/__init__.py"
+      }
+    },
+    {
+      "id": "File:tests/test_billing.py",
+      "key": "tests/test_billing.py",
+      "kind": "File",
+      "props": {
+        "key": "tests/test_billing.py",
+        "path": "tests/test_billing.py"
+      }
+    },
+    {
+      "id": "File:tests/test_notify.py",
+      "key": "tests/test_notify.py",
+      "kind": "File",
+      "props": {
+        "key": "tests/test_notify.py",
+        "path": "tests/test_notify.py"
+      }
+    },
+    {
+      "id": "File:tests/test_policy.py",
+      "key": "tests/test_policy.py",
+      "kind": "File",
+      "props": {
+        "key": "tests/test_policy.py",
+        "path": "tests/test_policy.py"
+      }
+    },
+    {
+      "id": "Human:human:maya@example.test",
+      "key": "human:maya@example.test",
+      "kind": "Human",
+      "props": {
+        "email": "maya@example.test",
+        "key": "human:maya@example.test",
+        "kind": "Human",
+        "name": "Maya Chen"
+      }
+    },
+    {
+      "id": "Result:5a8b84390c4a8fd9b088e05d:0",
+      "key": "5a8b84390c4a8fd9b088e05d:0",
+      "kind": "Result",
+      "props": {
+        "key": "5a8b84390c4a8fd9b088e05d:0",
+        "message": "AssertionError: 'receipt.v2' != 'receipt'",
+        "status": "failed"
+      }
+    },
+    {
+      "id": "Result:a61e346e28de4a264736f7dd:0",
+      "key": "a61e346e28de4a264736f7dd:0",
+      "kind": "Result",
+      "props": {
+        "key": "a61e346e28de4a264736f7dd:0",
+        "message": "",
+        "status": "passed"
+      }
+    },
+    {
+      "id": "Result:a61e346e28de4a264736f7dd:1",
+      "key": "a61e346e28de4a264736f7dd:1",
+      "kind": "Result",
+      "props": {
+        "key": "a61e346e28de4a264736f7dd:1",
+        "message": "",
+        "status": "passed"
+      }
+    },
+    {
+      "id": "Result:afcc1c5acfc0601c9a602c05:0",
+      "key": "afcc1c5acfc0601c9a602c05:0",
+      "kind": "Result",
+      "props": {
+        "key": "afcc1c5acfc0601c9a602c05:0",
+        "message": "AssertionError: True is not false",
+        "status": "failed"
+      }
+    },
+    {
+      "id": "Result:be582a81de10f8377d1d2fdc:0",
+      "key": "be582a81de10f8377d1d2fdc:0",
+      "kind": "Result",
+      "props": {
+        "key": "be582a81de10f8377d1d2fdc:0",
+        "message": "",
+        "status": "passed"
+      }
+    },
+    {
+      "id": "Result:c1205f68f6e67b7ec25944d8:0",
+      "key": "c1205f68f6e67b7ec25944d8:0",
+      "kind": "Result",
+      "props": {
+        "key": "c1205f68f6e67b7ec25944d8:0",
+        "message": "",
+        "status": "passed"
+      }
+    },
+    {
+      "id": "Task:TRAIL-100",
+      "key": "TRAIL-100",
+      "kind": "Task",
+      "props": {
+        "key": "TRAIL-100",
+        "name": "TRAIL-100"
+      }
+    },
+    {
+      "id": "Task:TRAIL-201",
+      "key": "TRAIL-201",
+      "kind": "Task",
+      "props": {
+        "key": "TRAIL-201",
+        "name": "TRAIL-201"
+      }
+    },
+    {
+      "id": "Task:TRAIL-303",
+      "key": "TRAIL-303",
+      "kind": "Task",
+      "props": {
+        "key": "TRAIL-303",
+        "name": "TRAIL-303"
+      }
+    },
+    {
+      "id": "Task:TRAIL-404",
+      "key": "TRAIL-404",
+      "kind": "Task",
+      "props": {
+        "key": "TRAIL-404",
+        "name": "TRAIL-404"
+      }
+    },
+    {
+      "id": "Test:3564dd59eb2ec212f378908b",
+      "key": "3564dd59eb2ec212f378908b",
+      "kind": "Test",
+      "props": {
+        "key": "3564dd59eb2ec212f378908b",
+        "name": "tests.test_policy.PolicyTests::test_checkout_policy",
+        "source": "tests/test_policy.py"
+      }
+    },
+    {
+      "id": "Test:44f27f62812e4138c001877f",
+      "key": "44f27f62812e4138c001877f",
+      "kind": "Test",
+      "props": {
+        "key": "44f27f62812e4138c001877f",
+        "name": "tests.test_billing.BillingTests::test_total",
+        "source": "tests/test_billing.py"
+      }
+    },
+    {
+      "id": "Test:6f170fd28a7a3f1db3d544f1",
+      "key": "6f170fd28a7a3f1db3d544f1",
+      "kind": "Test",
+      "props": {
+        "key": "6f170fd28a7a3f1db3d544f1",
+        "name": "tests.test_notify.NotifyTests::test_receipt_topic",
+        "source": "tests/test_notify.py"
+      }
+    },
+    {
+      "id": "TestRun:5a8b84390c4a8fd9b088e05d",
+      "key": "5a8b84390c4a8fd9b088e05d",
+      "kind": "TestRun",
+      "props": {
+        "finished_at": 1775469660,
+        "key": "5a8b84390c4a8fd9b088e05d",
+        "name": "03-receipt-failed",
+        "status": "failed"
+      }
+    },
+    {
+      "id": "TestRun:a61e346e28de4a264736f7dd",
+      "key": "a61e346e28de4a264736f7dd",
+      "kind": "TestRun",
+      "props": {
+        "finished_at": 1775471460,
+        "key": "a61e346e28de4a264736f7dd",
+        "name": "05-merge-smoke",
+        "status": "passed"
+      }
+    },
+    {
+      "id": "TestRun:afcc1c5acfc0601c9a602c05",
+      "key": "afcc1c5acfc0601c9a602c05",
+      "kind": "TestRun",
+      "props": {
+        "finished_at": 1775468460,
+        "key": "afcc1c5acfc0601c9a602c05",
+        "name": "01-policy-failed",
+        "status": "failed"
+      }
+    },
+    {
+      "id": "TestRun:be582a81de10f8377d1d2fdc",
+      "key": "be582a81de10f8377d1d2fdc",
+      "kind": "TestRun",
+      "props": {
+        "finished_at": 1775469060,
+        "key": "be582a81de10f8377d1d2fdc",
+        "name": "02-policy-passed",
+        "status": "passed"
+      }
+    },
+    {
+      "id": "TestRun:c1205f68f6e67b7ec25944d8",
+      "key": "c1205f68f6e67b7ec25944d8",
+      "kind": "TestRun",
+      "props": {
+        "finished_at": 1775470860,
+        "key": "c1205f68f6e67b7ec25944d8",
+        "name": "04-billing-restored",
+        "status": "passed"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "Agent:agent:claude",
+      "target": "Commit:32f9293a6bd778f08298cffed416d53a05d5a4b6",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Agent:agent:codex",
+      "target": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "worker"
+        ]
+      }
+    },
+    {
+      "source": "Agent:agent:codex",
+      "target": "Commit:dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "worker"
+        ]
+      }
+    },
+    {
+      "source": "Agent:agent:copilot",
+      "target": "Commit:9398bf01264c5409656889cc6a1c8115367267c2",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "co-author"
+        ]
+      }
+    },
+    {
+      "source": "Agent:agent:copilot",
+      "target": "Commit:bbadd0320e8f670961f08c67ef583eceaaa00d44",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Commit:0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "target": "Commit:9398bf01264c5409656889cc6a1c8115367267c2",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "target": "Task:TRAIL-404",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "target": "Commit:9398bf01264c5409656889cc6a1c8115367267c2",
+      "kind": "REVERTS",
+      "props": {}
+    },
+    {
+      "source": "Commit:0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "target": "File:checkout/billing.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 1,
+        "binary": false,
+        "deleted": 1
+      }
+    },
+    {
+      "source": "Commit:32f9293a6bd778f08298cffed416d53a05d5a4b6",
+      "target": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:32f9293a6bd778f08298cffed416d53a05d5a4b6",
+      "target": "Task:TRAIL-201",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:32f9293a6bd778f08298cffed416d53a05d5a4b6",
+      "target": "File:checkout/cart.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 3,
+        "binary": false,
+        "deleted": 3
+      }
+    },
+    {
+      "source": "Commit:77a655897101fabd5f7cb0e346ff40cd80860157",
+      "target": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:77a655897101fabd5f7cb0e346ff40cd80860157",
+      "target": "Task:TRAIL-100",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:77a655897101fabd5f7cb0e346ff40cd80860157",
+      "target": "File:checkout/billing.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 2,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:77a655897101fabd5f7cb0e346ff40cd80860157",
+      "target": "File:tests/test_billing.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 6,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:9398bf01264c5409656889cc6a1c8115367267c2",
+      "target": "Commit:bbadd0320e8f670961f08c67ef583eceaaa00d44",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:9398bf01264c5409656889cc6a1c8115367267c2",
+      "target": "Task:TRAIL-404",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:9398bf01264c5409656889cc6a1c8115367267c2",
+      "target": "File:checkout/billing.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 1,
+        "binary": false,
+        "deleted": 1
+      }
+    },
+    {
+      "source": "Commit:acd825438440a8275c95093c98563d89c2462bc2",
+      "target": "Human:human:maya@example.test",
+      "kind": "MERGED_BY",
+      "props": {}
+    },
+    {
+      "source": "Commit:acd825438440a8275c95093c98563d89c2462bc2",
+      "target": "Commit:0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:acd825438440a8275c95093c98563d89c2462bc2",
+      "target": "Commit:32f9293a6bd778f08298cffed416d53a05d5a4b6",
+      "kind": "PARENT",
+      "props": {
+        "number": 2
+      }
+    },
+    {
+      "source": "Commit:acd825438440a8275c95093c98563d89c2462bc2",
+      "target": "Task:TRAIL-201",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "target": "Commit:f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "target": "Task:TRAIL-201",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "target": "File:checkout/cart.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 2,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "target": "File:checkout/policy.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 1,
+        "binary": false,
+        "deleted": 1
+      }
+    },
+    {
+      "source": "Commit:bbadd0320e8f670961f08c67ef583eceaaa00d44",
+      "target": "Commit:f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:bbadd0320e8f670961f08c67ef583eceaaa00d44",
+      "target": "Task:TRAIL-303",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:bbadd0320e8f670961f08c67ef583eceaaa00d44",
+      "target": "File:checkout/notify.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 1,
+        "binary": false,
+        "deleted": 1
+      }
+    },
+    {
+      "source": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "target": "Task:TRAIL-100",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "target": "File:.gitignore",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 2,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "target": "File:checkout/__init__.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 0,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "target": "File:checkout/cart.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 2,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "target": "File:checkout/policy.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 2,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "target": "File:tests/__init__.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 0,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "target": "File:tests/test_policy.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 9,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+      "target": "Commit:acd825438440a8275c95093c98563d89c2462bc2",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+      "target": "Task:TRAIL-201",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+      "target": "File:checkout/audit.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 2,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "target": "Commit:77a655897101fabd5f7cb0e346ff40cd80860157",
+      "kind": "PARENT",
+      "props": {
+        "number": 1
+      }
+    },
+    {
+      "source": "Commit:f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "target": "Task:TRAIL-100",
+      "kind": "PART_OF",
+      "props": {}
+    },
+    {
+      "source": "Commit:f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "target": "File:checkout/notify.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 2,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Commit:f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "target": "File:tests/test_notify.py",
+      "kind": "TOUCHES",
+      "props": {
+        "added": 6,
+        "binary": false,
+        "deleted": 0
+      }
+    },
+    {
+      "source": "Human:human:maya@example.test",
+      "target": "Commit:0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Human:human:maya@example.test",
+      "target": "Commit:77a655897101fabd5f7cb0e346ff40cd80860157",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Human:human:maya@example.test",
+      "target": "Commit:9398bf01264c5409656889cc6a1c8115367267c2",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Human:human:maya@example.test",
+      "target": "Commit:acd825438440a8275c95093c98563d89c2462bc2",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Human:human:maya@example.test",
+      "target": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Human:human:maya@example.test",
+      "target": "Commit:c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Human:human:maya@example.test",
+      "target": "Commit:dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Human:human:maya@example.test",
+      "target": "Commit:f8dcffd117ba3d833b0f1582d1764e6127963e30",
+      "kind": "AUTHORED",
+      "props": {
+        "roles": [
+          "git-author"
+        ]
+      }
+    },
+    {
+      "source": "Result:5a8b84390c4a8fd9b088e05d:0",
+      "target": "File:checkout/notify.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:5a8b84390c4a8fd9b088e05d:0",
+      "target": "Test:6f170fd28a7a3f1db3d544f1",
+      "kind": "OF_TEST",
+      "props": {}
+    },
+    {
+      "source": "Result:a61e346e28de4a264736f7dd:0",
+      "target": "File:checkout/cart.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:a61e346e28de4a264736f7dd:0",
+      "target": "File:checkout/policy.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:a61e346e28de4a264736f7dd:0",
+      "target": "Test:3564dd59eb2ec212f378908b",
+      "kind": "OF_TEST",
+      "props": {}
+    },
+    {
+      "source": "Result:a61e346e28de4a264736f7dd:1",
+      "target": "File:checkout/billing.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:a61e346e28de4a264736f7dd:1",
+      "target": "Test:44f27f62812e4138c001877f",
+      "kind": "OF_TEST",
+      "props": {}
+    },
+    {
+      "source": "Result:afcc1c5acfc0601c9a602c05:0",
+      "target": "File:checkout/cart.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:afcc1c5acfc0601c9a602c05:0",
+      "target": "File:checkout/policy.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:afcc1c5acfc0601c9a602c05:0",
+      "target": "Test:3564dd59eb2ec212f378908b",
+      "kind": "OF_TEST",
+      "props": {}
+    },
+    {
+      "source": "Result:be582a81de10f8377d1d2fdc:0",
+      "target": "File:checkout/cart.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:be582a81de10f8377d1d2fdc:0",
+      "target": "File:checkout/policy.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:be582a81de10f8377d1d2fdc:0",
+      "target": "Test:3564dd59eb2ec212f378908b",
+      "kind": "OF_TEST",
+      "props": {}
+    },
+    {
+      "source": "Result:c1205f68f6e67b7ec25944d8:0",
+      "target": "File:checkout/billing.py",
+      "kind": "COVERS",
+      "props": {
+        "method": "import"
+      }
+    },
+    {
+      "source": "Result:c1205f68f6e67b7ec25944d8:0",
+      "target": "Test:44f27f62812e4138c001877f",
+      "kind": "OF_TEST",
+      "props": {}
+    },
+    {
+      "source": "Test:3564dd59eb2ec212f378908b",
+      "target": "File:checkout/cart.py",
+      "kind": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "Test:3564dd59eb2ec212f378908b",
+      "target": "File:checkout/policy.py",
+      "kind": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "Test:44f27f62812e4138c001877f",
+      "target": "File:checkout/billing.py",
+      "kind": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "Test:6f170fd28a7a3f1db3d544f1",
+      "target": "File:checkout/notify.py",
+      "kind": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TestRun:5a8b84390c4a8fd9b088e05d",
+      "target": "Result:5a8b84390c4a8fd9b088e05d:0",
+      "kind": "RECORDED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:5a8b84390c4a8fd9b088e05d",
+      "target": "Agent:agent:copilot",
+      "kind": "RUN_BY",
+      "props": {}
+    },
+    {
+      "source": "TestRun:5a8b84390c4a8fd9b088e05d",
+      "target": "Commit:bbadd0320e8f670961f08c67ef583eceaaa00d44",
+      "kind": "VERIFIED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:a61e346e28de4a264736f7dd",
+      "target": "Result:a61e346e28de4a264736f7dd:0",
+      "kind": "RECORDED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:a61e346e28de4a264736f7dd",
+      "target": "Result:a61e346e28de4a264736f7dd:1",
+      "kind": "RECORDED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:a61e346e28de4a264736f7dd",
+      "target": "Human:human:maya@example.test",
+      "kind": "RUN_BY",
+      "props": {}
+    },
+    {
+      "source": "TestRun:a61e346e28de4a264736f7dd",
+      "target": "Commit:acd825438440a8275c95093c98563d89c2462bc2",
+      "kind": "VERIFIED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:afcc1c5acfc0601c9a602c05",
+      "target": "Result:afcc1c5acfc0601c9a602c05:0",
+      "kind": "RECORDED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:afcc1c5acfc0601c9a602c05",
+      "target": "Human:human:maya@example.test",
+      "kind": "RUN_BY",
+      "props": {}
+    },
+    {
+      "source": "TestRun:afcc1c5acfc0601c9a602c05",
+      "target": "Commit:ba654a7dce5392dd9029870830c3628c0c7ef418",
+      "kind": "VERIFIED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:be582a81de10f8377d1d2fdc",
+      "target": "Result:be582a81de10f8377d1d2fdc:0",
+      "kind": "RECORDED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:be582a81de10f8377d1d2fdc",
+      "target": "Agent:agent:claude",
+      "kind": "RUN_BY",
+      "props": {}
+    },
+    {
+      "source": "TestRun:be582a81de10f8377d1d2fdc",
+      "target": "Commit:32f9293a6bd778f08298cffed416d53a05d5a4b6",
+      "kind": "VERIFIED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:c1205f68f6e67b7ec25944d8",
+      "target": "Result:c1205f68f6e67b7ec25944d8:0",
+      "kind": "RECORDED",
+      "props": {}
+    },
+    {
+      "source": "TestRun:c1205f68f6e67b7ec25944d8",
+      "target": "Human:human:maya@example.test",
+      "kind": "RUN_BY",
+      "props": {}
+    },
+    {
+      "source": "TestRun:c1205f68f6e67b7ec25944d8",
+      "target": "Commit:0c3b2f605fa7061e516abffb5e539908690c9a8f",
+      "kind": "VERIFIED",
+      "props": {}
+    }
+  ],
+  "defaults": {
+    "file": "checkout/cart.py",
+    "task": "TRAIL-303"
+  },
+  "questions": [
+    {
+      "id": "unverified",
+      "title": "Unverified changes",
+      "scope": null,
+      "examples": {
+        "": {
+          "statement": "MATCH (change:Commit)-[touch:TOUCHES]->(file:File)\n    WHERE change.active AND touch.renamed_away IS NULL AND NOT EXISTS {\n        MATCH (newer:Commit)-[:TOUCHES]->(file)\n        WHERE newer.active AND newer.ordinal > change.ordinal\n    }\n    MATCH (agent:Agent)-[:AUTHORED]->(change)\n    WITH change, file, agent ORDER BY agent.name\n    WITH change, file, collect(DISTINCT agent.name) AS agents\n    WHERE NOT EXISTS {\n    MATCH (run:TestRun)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n    MATCH (run)-[:VERIFIED]->(tested:Commit)-[:PARENT*0..]->(change)\n    WHERE run.status = 'passed' AND tested.active\n      AND (run.finished_at IS NULL OR run.finished_at >= change.time)\n}\n    RETURN file.path AS file, change.sha AS commit, change.subject AS subject, agents\n    ORDER BY change.ordinal DESC, file.path",
+          "parameters": {},
+          "answer": [
+            {
+              "file": "checkout/audit.py",
+              "commit": "dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+              "subject": "[TRAIL-201] Add checkout audit event",
+              "agents": [
+                "Codex"
+              ]
+            },
+            {
+              "file": "checkout/notify.py",
+              "commit": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+              "subject": "[TRAIL-303] Route receipts to the new topic",
+              "agents": [
+                "Copilot"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "blast-radius",
+      "title": "Blast radius",
+      "scope": "file",
+      "examples": {
+        ".gitignore": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": ".gitignore"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+              "name": "[TRAIL-100] Seed checkout service",
+              "hops": 1
+            },
+            {
+              "kind": "File",
+              "key": "checkout/__init__.py",
+              "name": "checkout/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/cart.py",
+              "name": "checkout/cart.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/policy.py",
+              "name": "checkout/policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/__init__.py",
+              "name": "tests/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/test_policy.py",
+              "name": "tests/test_policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Commit",
+              "key": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+              "name": "[TRAIL-201] Add account policy gate",
+              "hops": 3
+            },
+            {
+              "kind": "Commit",
+              "key": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+              "name": "[TRAIL-201] Wire cart to the policy gate",
+              "hops": 3
+            },
+            {
+              "kind": "Test",
+              "key": "3564dd59eb2ec212f378908b",
+              "name": "tests.test_policy.PolicyTests::test_checkout_policy",
+              "hops": 3
+            }
+          ]
+        },
+        "checkout/__init__.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "checkout/__init__.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+              "name": "[TRAIL-100] Seed checkout service",
+              "hops": 1
+            },
+            {
+              "kind": "File",
+              "key": ".gitignore",
+              "name": ".gitignore",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/cart.py",
+              "name": "checkout/cart.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/policy.py",
+              "name": "checkout/policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/__init__.py",
+              "name": "tests/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/test_policy.py",
+              "name": "tests/test_policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Commit",
+              "key": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+              "name": "[TRAIL-201] Add account policy gate",
+              "hops": 3
+            },
+            {
+              "kind": "Commit",
+              "key": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+              "name": "[TRAIL-201] Wire cart to the policy gate",
+              "hops": 3
+            },
+            {
+              "kind": "Test",
+              "key": "3564dd59eb2ec212f378908b",
+              "name": "tests.test_policy.PolicyTests::test_checkout_policy",
+              "hops": 3
+            }
+          ]
+        },
+        "checkout/audit.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "checkout/audit.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+              "name": "[TRAIL-201] Add checkout audit event",
+              "hops": 1
+            },
+            {
+              "kind": "Agent",
+              "key": "agent:codex",
+              "name": "Codex",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-201",
+              "name": "TRAIL-201",
+              "hops": 2
+            }
+          ]
+        },
+        "checkout/billing.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "checkout/billing.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "0c3b2f605fa7061e516abffb5e539908690c9a8f",
+              "name": "Revert \"[TRAIL-404] Experiment with deferred billing\"",
+              "hops": 1
+            },
+            {
+              "kind": "Commit",
+              "key": "77a655897101fabd5f7cb0e346ff40cd80860157",
+              "name": "[TRAIL-100] Seed billing",
+              "hops": 1
+            },
+            {
+              "kind": "Commit",
+              "key": "9398bf01264c5409656889cc6a1c8115367267c2",
+              "name": "[TRAIL-404] Experiment with deferred billing",
+              "hops": 1
+            },
+            {
+              "kind": "Test",
+              "key": "44f27f62812e4138c001877f",
+              "name": "tests.test_billing.BillingTests::test_total",
+              "hops": 1
+            },
+            {
+              "kind": "Agent",
+              "key": "agent:copilot",
+              "name": "Copilot",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/test_billing.py",
+              "name": "tests/test_billing.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-404",
+              "name": "TRAIL-404",
+              "hops": 2
+            }
+          ]
+        },
+        "checkout/cart.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "checkout/cart.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+              "name": "[TRAIL-100] Seed checkout service",
+              "hops": 1
+            },
+            {
+              "kind": "Commit",
+              "key": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+              "name": "[TRAIL-201] Add account policy gate",
+              "hops": 1
+            },
+            {
+              "kind": "Commit",
+              "key": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+              "name": "[TRAIL-201] Wire cart to the policy gate",
+              "hops": 1
+            },
+            {
+              "kind": "Test",
+              "key": "3564dd59eb2ec212f378908b",
+              "name": "tests.test_policy.PolicyTests::test_checkout_policy",
+              "hops": 1
+            },
+            {
+              "kind": "Agent",
+              "key": "agent:claude",
+              "name": "Claude",
+              "hops": 2
+            },
+            {
+              "kind": "Agent",
+              "key": "agent:codex",
+              "name": "Codex",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": ".gitignore",
+              "name": ".gitignore",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/__init__.py",
+              "name": "checkout/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/policy.py",
+              "name": "checkout/policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/__init__.py",
+              "name": "tests/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/test_policy.py",
+              "name": "tests/test_policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-201",
+              "name": "TRAIL-201",
+              "hops": 2
+            }
+          ]
+        },
+        "checkout/notify.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "checkout/notify.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "f8dcffd117ba3d833b0f1582d1764e6127963e30",
+              "name": "[TRAIL-100] Seed receipts",
+              "hops": 1
+            },
+            {
+              "kind": "Commit",
+              "key": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+              "name": "[TRAIL-303] Route receipts to the new topic",
+              "hops": 1
+            },
+            {
+              "kind": "Test",
+              "key": "6f170fd28a7a3f1db3d544f1",
+              "name": "tests.test_notify.NotifyTests::test_receipt_topic",
+              "hops": 1
+            },
+            {
+              "kind": "Agent",
+              "key": "agent:copilot",
+              "name": "Copilot",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/test_notify.py",
+              "name": "tests/test_notify.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-303",
+              "name": "TRAIL-303",
+              "hops": 2
+            }
+          ]
+        },
+        "checkout/policy.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "checkout/policy.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+              "name": "[TRAIL-100] Seed checkout service",
+              "hops": 1
+            },
+            {
+              "kind": "Commit",
+              "key": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+              "name": "[TRAIL-201] Add account policy gate",
+              "hops": 1
+            },
+            {
+              "kind": "Test",
+              "key": "3564dd59eb2ec212f378908b",
+              "name": "tests.test_policy.PolicyTests::test_checkout_policy",
+              "hops": 1
+            },
+            {
+              "kind": "Agent",
+              "key": "agent:codex",
+              "name": "Codex",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": ".gitignore",
+              "name": ".gitignore",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/__init__.py",
+              "name": "checkout/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/cart.py",
+              "name": "checkout/cart.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/__init__.py",
+              "name": "tests/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/test_policy.py",
+              "name": "tests/test_policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-201",
+              "name": "TRAIL-201",
+              "hops": 2
+            },
+            {
+              "kind": "Commit",
+              "key": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+              "name": "[TRAIL-201] Wire cart to the policy gate",
+              "hops": 3
+            }
+          ]
+        },
+        "tests/__init__.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "tests/__init__.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+              "name": "[TRAIL-100] Seed checkout service",
+              "hops": 1
+            },
+            {
+              "kind": "File",
+              "key": ".gitignore",
+              "name": ".gitignore",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/__init__.py",
+              "name": "checkout/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/cart.py",
+              "name": "checkout/cart.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/policy.py",
+              "name": "checkout/policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/test_policy.py",
+              "name": "tests/test_policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Commit",
+              "key": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+              "name": "[TRAIL-201] Add account policy gate",
+              "hops": 3
+            },
+            {
+              "kind": "Commit",
+              "key": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+              "name": "[TRAIL-201] Wire cart to the policy gate",
+              "hops": 3
+            },
+            {
+              "kind": "Test",
+              "key": "3564dd59eb2ec212f378908b",
+              "name": "tests.test_policy.PolicyTests::test_checkout_policy",
+              "hops": 3
+            }
+          ]
+        },
+        "tests/test_billing.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "tests/test_billing.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "77a655897101fabd5f7cb0e346ff40cd80860157",
+              "name": "[TRAIL-100] Seed billing",
+              "hops": 1
+            },
+            {
+              "kind": "File",
+              "key": "checkout/billing.py",
+              "name": "checkout/billing.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Commit",
+              "key": "0c3b2f605fa7061e516abffb5e539908690c9a8f",
+              "name": "Revert \"[TRAIL-404] Experiment with deferred billing\"",
+              "hops": 3
+            },
+            {
+              "kind": "Commit",
+              "key": "9398bf01264c5409656889cc6a1c8115367267c2",
+              "name": "[TRAIL-404] Experiment with deferred billing",
+              "hops": 3
+            },
+            {
+              "kind": "Test",
+              "key": "44f27f62812e4138c001877f",
+              "name": "tests.test_billing.BillingTests::test_total",
+              "hops": 3
+            }
+          ]
+        },
+        "tests/test_notify.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "tests/test_notify.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "f8dcffd117ba3d833b0f1582d1764e6127963e30",
+              "name": "[TRAIL-100] Seed receipts",
+              "hops": 1
+            },
+            {
+              "kind": "File",
+              "key": "checkout/notify.py",
+              "name": "checkout/notify.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Commit",
+              "key": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+              "name": "[TRAIL-303] Route receipts to the new topic",
+              "hops": 3
+            },
+            {
+              "kind": "Test",
+              "key": "6f170fd28a7a3f1db3d544f1",
+              "name": "tests.test_notify.NotifyTests::test_receipt_topic",
+              "hops": 3
+            }
+          ]
+        },
+        "tests/test_policy.py": {
+          "statement": "MATCH p=(start:File {key: $file})-[:TOUCHES|PART_OF|AUTHORED|COVERS*1..3]-(end)\nWHERE start <> end\n  AND NOT 'Result' IN labels(end)\n  AND all(r IN relationships(p)[0..-1] WHERE type(r) = 'TOUCHES')\n  AND all(n IN nodes(p) WHERE NOT 'Commit' IN labels(n) OR n.active)\nRETURN coalesce(end.kind, head(labels(end))) AS kind, end.key AS key,\n       coalesce(end.path, end.name, end.subject) AS name, min(length(p)) AS hops\nORDER BY hops, kind, name, key",
+          "parameters": {
+            "file": "tests/test_policy.py"
+          },
+          "answer": [
+            {
+              "kind": "Commit",
+              "key": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+              "name": "[TRAIL-100] Seed checkout service",
+              "hops": 1
+            },
+            {
+              "kind": "File",
+              "key": ".gitignore",
+              "name": ".gitignore",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/__init__.py",
+              "name": "checkout/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/cart.py",
+              "name": "checkout/cart.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "checkout/policy.py",
+              "name": "checkout/policy.py",
+              "hops": 2
+            },
+            {
+              "kind": "File",
+              "key": "tests/__init__.py",
+              "name": "tests/__init__.py",
+              "hops": 2
+            },
+            {
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "name": "Maya Chen",
+              "hops": 2
+            },
+            {
+              "kind": "Task",
+              "key": "TRAIL-100",
+              "name": "TRAIL-100",
+              "hops": 2
+            },
+            {
+              "kind": "Commit",
+              "key": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+              "name": "[TRAIL-201] Add account policy gate",
+              "hops": 3
+            },
+            {
+              "kind": "Commit",
+              "key": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+              "name": "[TRAIL-201] Wire cart to the policy gate",
+              "hops": 3
+            },
+            {
+              "kind": "Test",
+              "key": "3564dd59eb2ec212f378908b",
+              "name": "tests.test_policy.PolicyTests::test_checkout_policy",
+              "hops": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "who-to-ask",
+      "title": "Who to ask",
+      "scope": "file",
+      "examples": {
+        ".gitignore": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": ".gitignore"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "c08d7481c02d4df3a4246f6680e87beaa66d68ee"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "checkout/__init__.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "checkout/__init__.py"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "c08d7481c02d4df3a4246f6680e87beaa66d68ee"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "checkout/audit.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "checkout/audit.py"
+          },
+          "answer": [
+            {
+              "name": "Codex",
+              "kind": "Agent",
+              "key": "agent:codex",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "dcbed174d6f1ba9f7b1ddc1bf083d35625039937"
+              ],
+              "runs": []
+            },
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "dcbed174d6f1ba9f7b1ddc1bf083d35625039937"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "checkout/billing.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "checkout/billing.py"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 3,
+              "verifications": 2,
+              "score": 7,
+              "change_commits": [
+                "0c3b2f605fa7061e516abffb5e539908690c9a8f",
+                "9398bf01264c5409656889cc6a1c8115367267c2",
+                "77a655897101fabd5f7cb0e346ff40cd80860157"
+              ],
+              "runs": [
+                "a61e346e28de4a264736f7dd",
+                "c1205f68f6e67b7ec25944d8"
+              ]
+            },
+            {
+              "name": "Copilot",
+              "kind": "Agent",
+              "key": "agent:copilot",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "9398bf01264c5409656889cc6a1c8115367267c2"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "checkout/cart.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "checkout/cart.py"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 2,
+              "verifications": 1,
+              "score": 4,
+              "change_commits": [
+                "ba654a7dce5392dd9029870830c3628c0c7ef418",
+                "c08d7481c02d4df3a4246f6680e87beaa66d68ee"
+              ],
+              "runs": [
+                "a61e346e28de4a264736f7dd"
+              ]
+            },
+            {
+              "name": "Claude",
+              "kind": "Agent",
+              "key": "agent:claude",
+              "touches": 1,
+              "verifications": 1,
+              "score": 3,
+              "change_commits": [
+                "32f9293a6bd778f08298cffed416d53a05d5a4b6"
+              ],
+              "runs": [
+                "be582a81de10f8377d1d2fdc"
+              ]
+            },
+            {
+              "name": "Codex",
+              "kind": "Agent",
+              "key": "agent:codex",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "ba654a7dce5392dd9029870830c3628c0c7ef418"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "checkout/notify.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "checkout/notify.py"
+          },
+          "answer": [
+            {
+              "name": "Copilot",
+              "kind": "Agent",
+              "key": "agent:copilot",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "bbadd0320e8f670961f08c67ef583eceaaa00d44"
+              ],
+              "runs": []
+            },
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "f8dcffd117ba3d833b0f1582d1764e6127963e30"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "checkout/policy.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "checkout/policy.py"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 2,
+              "verifications": 1,
+              "score": 4,
+              "change_commits": [
+                "ba654a7dce5392dd9029870830c3628c0c7ef418",
+                "c08d7481c02d4df3a4246f6680e87beaa66d68ee"
+              ],
+              "runs": [
+                "a61e346e28de4a264736f7dd"
+              ]
+            },
+            {
+              "name": "Claude",
+              "kind": "Agent",
+              "key": "agent:claude",
+              "touches": 0,
+              "verifications": 1,
+              "score": 2,
+              "change_commits": [],
+              "runs": [
+                "be582a81de10f8377d1d2fdc"
+              ]
+            },
+            {
+              "name": "Codex",
+              "kind": "Agent",
+              "key": "agent:codex",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "ba654a7dce5392dd9029870830c3628c0c7ef418"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "tests/__init__.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "tests/__init__.py"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "c08d7481c02d4df3a4246f6680e87beaa66d68ee"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "tests/test_billing.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "tests/test_billing.py"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "77a655897101fabd5f7cb0e346ff40cd80860157"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "tests/test_notify.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "tests/test_notify.py"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "f8dcffd117ba3d833b0f1582d1764e6127963e30"
+              ],
+              "runs": []
+            }
+          ]
+        },
+        "tests/test_policy.py": {
+          "statement": "MATCH (h:Commit) WHERE h.active\nWITH max(h.ordinal) - 19 AS earliest\nMATCH (file:File {key: $file}), (person:Actor)\nOPTIONAL MATCH (person)-[:AUTHORED]->(change:Commit)-[:TOUCHES]->(file)\nWHERE change.active AND change.ordinal >= earliest\nWITH earliest, file, person, collect(DISTINCT change.sha) AS change_commits,\n     max(change.ordinal) AS latestTouch\nOPTIONAL MATCH (person)<-[:RUN_BY]-(run:TestRun)-[:VERIFIED]->(tested:Commit)\nWHERE tested.active AND tested.ordinal >= earliest AND run.status = 'passed'\n  AND EXISTS {\n      MATCH (run)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n  }\nWITH person, change_commits, collect(DISTINCT run.key) AS runs, latestTouch,\n     max(tested.ordinal) AS latestVerification\nWITH person, change_commits, runs, latestTouch, latestVerification,\n     size(change_commits) AS touches, size(runs) AS verifications\nWHERE touches + verifications > 0\nRETURN person.name AS name, person.kind AS kind, person.key AS key,\n       touches, verifications, touches + 2 * verifications AS score, change_commits, runs\nORDER BY score DESC, coalesce(latestVerification, -1) DESC,\n         coalesce(latestTouch, -1) DESC, name, key",
+          "parameters": {
+            "file": "tests/test_policy.py"
+          },
+          "answer": [
+            {
+              "name": "Maya Chen",
+              "kind": "Human",
+              "key": "human:maya@example.test",
+              "touches": 1,
+              "verifications": 0,
+              "score": 1,
+              "change_commits": [
+                "c08d7481c02d4df3a4246f6680e87beaa66d68ee"
+              ],
+              "runs": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "handoff",
+      "title": "Handoff brief",
+      "scope": "task",
+      "examples": {
+        "TRAIL-100": {
+          "statement": "MATCH (task:Task {key: $task})\nWHERE EXISTS { MATCH (c:Commit)-[:PART_OF]->(task) WHERE c.active }\nCALL {\n    WITH task\n    MATCH (c:Commit)-[:PART_OF]->(task)\n    WHERE c.active\n    WITH c ORDER BY c.ordinal DESC LIMIT 8\n    RETURN collect({sha: c.sha, subject: c.subject}) AS commits\n}\nCALL {\n    WITH task\n    MATCH (task)<-[:PART_OF]-(c:Commit)-[:TOUCHES]->(f:File)\n    WHERE c.active\n    WITH f, max(c.ordinal) AS latest ORDER BY latest DESC, f.path LIMIT 15\n    RETURN collect(f.path) AS files\n}\nCALL {\n    WITH task\n    MATCH (a:Agent)-[attribution:AUTHORED]->(c:Commit)-[:PART_OF]->(task)\n    WHERE c.active\n    WITH a, c, CASE WHEN 'worker' IN attribution.roles THEN 0\n                   WHEN 'git-author' IN attribution.roles THEN 1 ELSE 2 END AS priority\n    ORDER BY c.ordinal DESC, priority, a.key LIMIT 1\n    RETURN head(collect({name: a.name, key: a.key, commit: c.sha, model: c.model})) AS last_agent\n}\nCALL {\n    WITH task\n    MATCH (tested:Commit)<-[:VERIFIED]-(run:TestRun)-[:RECORDED]->(result:Result)-[:OF_TEST]->(test:Test)\n    WHERE tested.active AND result.status = 'failed'\n      AND EXISTS {\n          MATCH (result)-[:COVERS]->(:File)<-[:TOUCHES]-(change:Commit)-[:PART_OF]->(task)\n          WHERE change.active\n      }\n      AND NOT EXISTS {\n          MATCH (test)<-[:OF_TEST]-(later:Result)<-[:RECORDED]-(other:TestRun)\n                -[:VERIFIED]->(snapshot:Commit)-[:PARENT*0..]->(tested)\n          WHERE snapshot.active AND later.status <> 'skipped'\n            AND (snapshot.ordinal > tested.ordinal OR\n                 (snapshot = tested AND coalesce(other.finished_at, snapshot.time) >\n                                        coalesce(run.finished_at, tested.time)))\n      }\n    WITH tested, run, result, test ORDER BY tested.ordinal DESC, run.finished_at DESC, test.name LIMIT 8\n    RETURN collect({test: test.name, key: test.key, report: run.name,\n                    commit: tested.sha, message: result.message}) AS failing_tests\n}\nRETURN task.key AS task, files, commits, failing_tests, last_agent",
+          "parameters": {
+            "task": "TRAIL-100"
+          },
+          "answer": {
+            "task": "TRAIL-100",
+            "files": [
+              "checkout/notify.py",
+              "tests/test_notify.py",
+              "checkout/billing.py",
+              "tests/test_billing.py",
+              ".gitignore",
+              "checkout/__init__.py",
+              "checkout/cart.py",
+              "checkout/policy.py",
+              "tests/__init__.py",
+              "tests/test_policy.py"
+            ],
+            "commits": [
+              {
+                "sha": "f8dcffd117ba3d833b0f1582d1764e6127963e30",
+                "subject": "[TRAIL-100] Seed receipts"
+              },
+              {
+                "sha": "77a655897101fabd5f7cb0e346ff40cd80860157",
+                "subject": "[TRAIL-100] Seed billing"
+              },
+              {
+                "sha": "c08d7481c02d4df3a4246f6680e87beaa66d68ee",
+                "subject": "[TRAIL-100] Seed checkout service"
+              }
+            ],
+            "failing_tests": [
+              {
+                "commit": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+                "key": "6f170fd28a7a3f1db3d544f1",
+                "message": "AssertionError: 'receipt.v2' != 'receipt'",
+                "report": "03-receipt-failed",
+                "test": "tests.test_notify.NotifyTests::test_receipt_topic"
+              }
+            ],
+            "last_agent": null
+          }
+        },
+        "TRAIL-201": {
+          "statement": "MATCH (task:Task {key: $task})\nWHERE EXISTS { MATCH (c:Commit)-[:PART_OF]->(task) WHERE c.active }\nCALL {\n    WITH task\n    MATCH (c:Commit)-[:PART_OF]->(task)\n    WHERE c.active\n    WITH c ORDER BY c.ordinal DESC LIMIT 8\n    RETURN collect({sha: c.sha, subject: c.subject}) AS commits\n}\nCALL {\n    WITH task\n    MATCH (task)<-[:PART_OF]-(c:Commit)-[:TOUCHES]->(f:File)\n    WHERE c.active\n    WITH f, max(c.ordinal) AS latest ORDER BY latest DESC, f.path LIMIT 15\n    RETURN collect(f.path) AS files\n}\nCALL {\n    WITH task\n    MATCH (a:Agent)-[attribution:AUTHORED]->(c:Commit)-[:PART_OF]->(task)\n    WHERE c.active\n    WITH a, c, CASE WHEN 'worker' IN attribution.roles THEN 0\n                   WHEN 'git-author' IN attribution.roles THEN 1 ELSE 2 END AS priority\n    ORDER BY c.ordinal DESC, priority, a.key LIMIT 1\n    RETURN head(collect({name: a.name, key: a.key, commit: c.sha, model: c.model})) AS last_agent\n}\nCALL {\n    WITH task\n    MATCH (tested:Commit)<-[:VERIFIED]-(run:TestRun)-[:RECORDED]->(result:Result)-[:OF_TEST]->(test:Test)\n    WHERE tested.active AND result.status = 'failed'\n      AND EXISTS {\n          MATCH (result)-[:COVERS]->(:File)<-[:TOUCHES]-(change:Commit)-[:PART_OF]->(task)\n          WHERE change.active\n      }\n      AND NOT EXISTS {\n          MATCH (test)<-[:OF_TEST]-(later:Result)<-[:RECORDED]-(other:TestRun)\n                -[:VERIFIED]->(snapshot:Commit)-[:PARENT*0..]->(tested)\n          WHERE snapshot.active AND later.status <> 'skipped'\n            AND (snapshot.ordinal > tested.ordinal OR\n                 (snapshot = tested AND coalesce(other.finished_at, snapshot.time) >\n                                        coalesce(run.finished_at, tested.time)))\n      }\n    WITH tested, run, result, test ORDER BY tested.ordinal DESC, run.finished_at DESC, test.name LIMIT 8\n    RETURN collect({test: test.name, key: test.key, report: run.name,\n                    commit: tested.sha, message: result.message}) AS failing_tests\n}\nRETURN task.key AS task, files, commits, failing_tests, last_agent",
+          "parameters": {
+            "task": "TRAIL-201"
+          },
+          "answer": {
+            "task": "TRAIL-201",
+            "files": [
+              "checkout/audit.py",
+              "checkout/cart.py",
+              "checkout/policy.py"
+            ],
+            "commits": [
+              {
+                "sha": "dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+                "subject": "[TRAIL-201] Add checkout audit event"
+              },
+              {
+                "sha": "acd825438440a8275c95093c98563d89c2462bc2",
+                "subject": "[TRAIL-201] Merge checkout policy"
+              },
+              {
+                "sha": "32f9293a6bd778f08298cffed416d53a05d5a4b6",
+                "subject": "[TRAIL-201] Wire cart to the policy gate"
+              },
+              {
+                "sha": "ba654a7dce5392dd9029870830c3628c0c7ef418",
+                "subject": "[TRAIL-201] Add account policy gate"
+              }
+            ],
+            "failing_tests": [],
+            "last_agent": {
+              "commit": "dcbed174d6f1ba9f7b1ddc1bf083d35625039937",
+              "key": "agent:codex",
+              "model": "gpt-6.2-sol",
+              "name": "Codex"
+            }
+          }
+        },
+        "TRAIL-303": {
+          "statement": "MATCH (task:Task {key: $task})\nWHERE EXISTS { MATCH (c:Commit)-[:PART_OF]->(task) WHERE c.active }\nCALL {\n    WITH task\n    MATCH (c:Commit)-[:PART_OF]->(task)\n    WHERE c.active\n    WITH c ORDER BY c.ordinal DESC LIMIT 8\n    RETURN collect({sha: c.sha, subject: c.subject}) AS commits\n}\nCALL {\n    WITH task\n    MATCH (task)<-[:PART_OF]-(c:Commit)-[:TOUCHES]->(f:File)\n    WHERE c.active\n    WITH f, max(c.ordinal) AS latest ORDER BY latest DESC, f.path LIMIT 15\n    RETURN collect(f.path) AS files\n}\nCALL {\n    WITH task\n    MATCH (a:Agent)-[attribution:AUTHORED]->(c:Commit)-[:PART_OF]->(task)\n    WHERE c.active\n    WITH a, c, CASE WHEN 'worker' IN attribution.roles THEN 0\n                   WHEN 'git-author' IN attribution.roles THEN 1 ELSE 2 END AS priority\n    ORDER BY c.ordinal DESC, priority, a.key LIMIT 1\n    RETURN head(collect({name: a.name, key: a.key, commit: c.sha, model: c.model})) AS last_agent\n}\nCALL {\n    WITH task\n    MATCH (tested:Commit)<-[:VERIFIED]-(run:TestRun)-[:RECORDED]->(result:Result)-[:OF_TEST]->(test:Test)\n    WHERE tested.active AND result.status = 'failed'\n      AND EXISTS {\n          MATCH (result)-[:COVERS]->(:File)<-[:TOUCHES]-(change:Commit)-[:PART_OF]->(task)\n          WHERE change.active\n      }\n      AND NOT EXISTS {\n          MATCH (test)<-[:OF_TEST]-(later:Result)<-[:RECORDED]-(other:TestRun)\n                -[:VERIFIED]->(snapshot:Commit)-[:PARENT*0..]->(tested)\n          WHERE snapshot.active AND later.status <> 'skipped'\n            AND (snapshot.ordinal > tested.ordinal OR\n                 (snapshot = tested AND coalesce(other.finished_at, snapshot.time) >\n                                        coalesce(run.finished_at, tested.time)))\n      }\n    WITH tested, run, result, test ORDER BY tested.ordinal DESC, run.finished_at DESC, test.name LIMIT 8\n    RETURN collect({test: test.name, key: test.key, report: run.name,\n                    commit: tested.sha, message: result.message}) AS failing_tests\n}\nRETURN task.key AS task, files, commits, failing_tests, last_agent",
+          "parameters": {
+            "task": "TRAIL-303"
+          },
+          "answer": {
+            "task": "TRAIL-303",
+            "files": [
+              "checkout/notify.py"
+            ],
+            "commits": [
+              {
+                "sha": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+                "subject": "[TRAIL-303] Route receipts to the new topic"
+              }
+            ],
+            "failing_tests": [
+              {
+                "commit": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+                "key": "6f170fd28a7a3f1db3d544f1",
+                "message": "AssertionError: 'receipt.v2' != 'receipt'",
+                "report": "03-receipt-failed",
+                "test": "tests.test_notify.NotifyTests::test_receipt_topic"
+              }
+            ],
+            "last_agent": {
+              "commit": "bbadd0320e8f670961f08c67ef583eceaaa00d44",
+              "key": "agent:copilot",
+              "model": null,
+              "name": "Copilot"
+            }
+          }
+        },
+        "TRAIL-404": {
+          "statement": "MATCH (task:Task {key: $task})\nWHERE EXISTS { MATCH (c:Commit)-[:PART_OF]->(task) WHERE c.active }\nCALL {\n    WITH task\n    MATCH (c:Commit)-[:PART_OF]->(task)\n    WHERE c.active\n    WITH c ORDER BY c.ordinal DESC LIMIT 8\n    RETURN collect({sha: c.sha, subject: c.subject}) AS commits\n}\nCALL {\n    WITH task\n    MATCH (task)<-[:PART_OF]-(c:Commit)-[:TOUCHES]->(f:File)\n    WHERE c.active\n    WITH f, max(c.ordinal) AS latest ORDER BY latest DESC, f.path LIMIT 15\n    RETURN collect(f.path) AS files\n}\nCALL {\n    WITH task\n    MATCH (a:Agent)-[attribution:AUTHORED]->(c:Commit)-[:PART_OF]->(task)\n    WHERE c.active\n    WITH a, c, CASE WHEN 'worker' IN attribution.roles THEN 0\n                   WHEN 'git-author' IN attribution.roles THEN 1 ELSE 2 END AS priority\n    ORDER BY c.ordinal DESC, priority, a.key LIMIT 1\n    RETURN head(collect({name: a.name, key: a.key, commit: c.sha, model: c.model})) AS last_agent\n}\nCALL {\n    WITH task\n    MATCH (tested:Commit)<-[:VERIFIED]-(run:TestRun)-[:RECORDED]->(result:Result)-[:OF_TEST]->(test:Test)\n    WHERE tested.active AND result.status = 'failed'\n      AND EXISTS {\n          MATCH (result)-[:COVERS]->(:File)<-[:TOUCHES]-(change:Commit)-[:PART_OF]->(task)\n          WHERE change.active\n      }\n      AND NOT EXISTS {\n          MATCH (test)<-[:OF_TEST]-(later:Result)<-[:RECORDED]-(other:TestRun)\n                -[:VERIFIED]->(snapshot:Commit)-[:PARENT*0..]->(tested)\n          WHERE snapshot.active AND later.status <> 'skipped'\n            AND (snapshot.ordinal > tested.ordinal OR\n                 (snapshot = tested AND coalesce(other.finished_at, snapshot.time) >\n                                        coalesce(run.finished_at, tested.time)))\n      }\n    WITH tested, run, result, test ORDER BY tested.ordinal DESC, run.finished_at DESC, test.name LIMIT 8\n    RETURN collect({test: test.name, key: test.key, report: run.name,\n                    commit: tested.sha, message: result.message}) AS failing_tests\n}\nRETURN task.key AS task, files, commits, failing_tests, last_agent",
+          "parameters": {
+            "task": "TRAIL-404"
+          },
+          "answer": {
+            "task": "TRAIL-404",
+            "files": [
+              "checkout/billing.py"
+            ],
+            "commits": [
+              {
+                "sha": "0c3b2f605fa7061e516abffb5e539908690c9a8f",
+                "subject": "Revert \"[TRAIL-404] Experiment with deferred billing\""
+              },
+              {
+                "sha": "9398bf01264c5409656889cc6a1c8115367267c2",
+                "subject": "[TRAIL-404] Experiment with deferred billing"
+              }
+            ],
+            "failing_tests": [],
+            "last_agent": {
+              "commit": "9398bf01264c5409656889cc6a1c8115367267c2",
+              "key": "agent:copilot",
+              "model": null,
+              "name": "Copilot"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Agent trust",
+      "scope": null,
+      "examples": {
+        "": {
+          "statement": "MATCH (agent:Agent)-[:AUTHORED]->(change:Commit)\n    WHERE change.active\n    WITH agent, change,\n         EXISTS {\n             MATCH (undo:Commit)-[:REVERTS]->(change) WHERE undo.active\n         } AS reverted,\n         EXISTS {\n             MATCH (change)-[touch:TOUCHES]->(:File) WHERE touch.renamed_away IS NULL\n         } AND NOT EXISTS {\n             MATCH (change)-[touch:TOUCHES]->(file:File)\n             WHERE touch.renamed_away IS NULL AND NOT EXISTS {\n    MATCH (run:TestRun)-[:RECORDED]->(:Result {status: 'passed'})-[:COVERS]->(file)\n    MATCH (run)-[:VERIFIED]->(tested:Commit)-[:PARENT*0..]->(change)\n    WHERE run.status = 'passed' AND tested.active\n      AND (run.finished_at IS NULL OR run.finished_at >= change.time)\n}\n         } AS verified\n    WITH agent, count(*) AS commits,\n         sum(CASE WHEN reverted THEN 1 ELSE 0 END) AS reverted,\n         sum(CASE WHEN verified AND NOT reverted THEN 1 ELSE 0 END) AS verified\n    RETURN agent.name AS agent, agent.key AS key, commits, verified, reverted,\n           commits - verified - reverted AS unverified,\n           1.0 * verified / commits AS verified_share, 1.0 * reverted / commits AS reverted_share\n    ORDER BY verified_share DESC, reverted_share, agent",
+          "parameters": {},
+          "answer": [
+            {
+              "agent": "Claude",
+              "key": "agent:claude",
+              "commits": 1,
+              "verified": 1,
+              "reverted": 0,
+              "unverified": 0,
+              "verified_share": 1.0,
+              "reverted_share": 0.0
+            },
+            {
+              "agent": "Codex",
+              "key": "agent:codex",
+              "commits": 2,
+              "verified": 1,
+              "reverted": 0,
+              "unverified": 1,
+              "verified_share": 0.5,
+              "reverted_share": 0.0
+            },
+            {
+              "agent": "Copilot",
+              "key": "agent:copilot",
+              "commits": 2,
+              "verified": 0,
+              "reverted": 1,
+              "unverified": 1,
+              "verified_share": 0.0,
+              "reverted_share": 0.5
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
