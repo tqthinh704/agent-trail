@@ -1,0 +1,19 @@
+name: Agent Trail
+on: pull_request
+permissions:
+  contents: read
+
+jobs:
+  agent-trail:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # Run your tests here if the reports are generated during CI.
+      # Each JSON or JUnit report must identify the commit it tested.
+      - uses: tqthinh704/dream01/agent-trail@main
+        with:
+          # reports: 'test-results/**/*.xml'
+          fail-on-unverified: 'true'

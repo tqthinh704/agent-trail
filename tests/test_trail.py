@@ -10,6 +10,7 @@ from agent_trail.graph import connect, ingest
 from agent_trail.ingest_git import read_history
 from agent_trail.ingest_tests import Report, Result, read_junit, read_reports, test_source as locate_test
 from agent_trail.queries import answer, query_arguments
+from agent_trail.report import markdown_cell
 
 
 @pytest.fixture(scope="session")
@@ -98,6 +99,51 @@ def test_trust(demo):
         ("Codex", 1, 0, 1, 0.5, 0.0),
         ("Copilot", 0, 1, 1, 0.0, 0.5),
     ]
+
+
+def test_report_markdown(demo, capsys):
+    assert main(["report", "--database", str(DEFAULT_DB)]) == 0
+    output = capsys.readouterr()
+    assert output.err == ""
+    assert output.out.startswith("## Agent Trail\n\n### Unverified agent changes (2)\n")
+    assert "| File | Commit | Agent(s) | Subject |" in output.out
+    for row in answer(demo, "unverified"):
+        assert f'| {row["file"]} | {row["commit"][:8]} | {row["agents"][0]} |' in output.out
+    assert "### Agent trust" in output.out
+    assert "| Claude | 1 | 1 | 0 | 0 | 100% |" in output.out
+    assert "### Top blast-radius files (last 10 commits)" in output.out
+    assert "| checkout/cart.py | 5 |" in output.out
+
+
+def test_report_markdown_escapes_table_cells():
+    assert markdown_cell("path|name\n<script>") == "path&#124;name &lt;script&gt;"
+    assert markdown_cell("[link](url) @user") == "&#91;link&#93;(url) &#64;user"
+
+
+def test_report_gate_exit_code_and_recent_window(demo):
+    result = subprocess.run(
+        [sys.executable, "-m", "agent_trail", "--db", str(DEFAULT_DB), "report", "--format", "json",
+         "--since-commits", "1", "--fail-on-unverified"],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    assert result.returncode == 3
+    assert result.stderr == ""
+    report = json.loads(result.stdout)
+    assert report["unverified_changes"] == answer(demo, "unverified")
+    assert report["agent_trust"] == answer(demo, "trust")
+    assert report["since_commits"] == 1
+    assert report["blast_radius"] == [{"file": "checkout/audit.py", "related_files": 0}]
+
+
+def test_report_gate_passes_without_unverified_changes(sample, tmp_path, capsys):
+    repo, commits, _ = sample
+    database = tmp_path / "human-only.rl"
+    ingest(database, repo, commits[:1], [])
+    assert main(["--db", str(database), "report", "--fail-on-unverified"]) == 0
+    output = capsys.readouterr()
+    assert "No unverified agent changes." in output.out
+    assert "No agent commits." in output.out
+    assert output.err == ""
 
 
 def test_passing_sibling_run_cannot_verify_a_change(sample, tmp_path):

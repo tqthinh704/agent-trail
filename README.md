@@ -92,6 +92,18 @@ Put reports under the target repo's `.agent-trail/reports/` or pass repeatable `
 
 Optional report metadata includes `finished_at` (ISO 8601 with timezone or Unix seconds), `runner_name`, and `runner_email`. JUnit uses properties with the same names, with an ISO 8601 completion timestamp, plus an optional comma-separated `covers` attribute on each testcase. For existing reports without commit metadata, pass `--report-commit <tested-sha>` only when every report missing a commit ran against that snapshot. Reports can contain `passed`, `failed`, or `skipped` cases. A run with any failed case does not supply passing verification.
 
+## Use it in CI
+
+```sh
+python -m agent_trail report --database data/trail.rl --fail-on-unverified
+```
+
+The report prints Markdown by default. Use `--format json` for all unverified rows and the same trust and blast-radius data. The blast-radius table ranks up to ten files changed in the last ten commits by how many other files they were changed alongside in the store's active history. Use `--since-commits N` to adjust the blast-radius window. With `--fail-on-unverified`, any unverified change in the store makes the command exit with status 3 after printing the report.
+
+Copy [the example workflow](examples/agent-trail.yml) into your repository's `.github/workflows/` directory and use an action ref that includes this release. Check out full Git history, then run your test steps before the action if they generate reports. The action accepts a repository `path` (default `.`) and an optional repository-relative `reports` glob. An explicit glob must match at least one JSON or JUnit XML report. When omitted, the action discovers reports under `.agent-trail/reports/`. Include the tested commit in each report's metadata.
+
+The action installs Agent Trail and Relate, ingests into a temporary store, and writes to the GitHub Actions job summary even when the gate fails. Set `fail-on-unverified: 'true'` to enable the gate. The default is `'false'`.
+
 ## Where the data lives
 
 `data/trail.rl` is the bundled Relate store for the synthetic demo. `viewer/graph.json` is its static export with the graph and precomputed answers. The generated Git repo and reports live under the ignored `demo/sample-repo/` directory. Local stores and default local exports live under ignored `data/` paths. For example, `python -m agent_trail --db data/local.rl export --file README.md` writes `data/local-graph.json`.

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-trail"
+version = "3.0.0"
+description = "Trace and verify agent-authored changes with Relate."
+requires-python = ">=3.10"
+dependencies = ["relate-db==1.4.0"]
+
+[tool.setuptools]
+packages = ["agent_trail"]

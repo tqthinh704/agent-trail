@@ -1,0 +1,31 @@
+name: Agent Trail
+description: Summarize agent changes and optionally require passing test evidence.
+inputs:
+  path:
+    description: Path to the checked-out repository, relative to the workspace.
+    default: '.'
+  reports:
+    description: Glob for JSON or JUnit reports, relative to the target repository. Defaults to .agent-trail/reports discovery.
+    default: ''
+  fail-on-unverified:
+    description: Fail the step when the report finds unverified agent changes.
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.10'
+    - name: Install Agent Trail and Relate
+      shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+      run: python -I -m pip install "$ACTION_PATH"
+    - name: Write Agent Trail summary
+      shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+        TRAIL_REPO: ${{ inputs.path }}
+        TRAIL_REPORTS: ${{ inputs.reports }}
+        TRAIL_FAIL_ON_UNVERIFIED: ${{ inputs.fail-on-unverified }}
+      run: python -I "$ACTION_PATH/scripts/ci_report.py"

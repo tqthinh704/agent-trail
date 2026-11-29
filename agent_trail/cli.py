@@ -1,4 +1,4 @@
-"""Command-line entry points for ingest, read-only queries, and export."""
+"""Command-line entry points for ingest, read-only queries, reporting, and export."""
 
 import argparse
 import json
@@ -13,6 +13,7 @@ from .ingest_git import read_history, repo_root
 from .ingest_tests import read_reports
 from .mcp import serve
 from .queries import QUERIES, query_arguments, run_query
+from .report import build_report, render_markdown
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,6 +43,13 @@ def parser():
 
     brief = commands.add_parser("brief", help="print the handoff JSON for a task")
     brief.add_argument("task")
+
+    report = commands.add_parser("report", help="summarize agent changes for CI")
+    report.add_argument("--database", type=Path, help="single-file store")
+    report.add_argument("--format", choices=("markdown", "json"), default="markdown")
+    report.add_argument("--fail-on-unverified", action="store_true", help="exit 3 if changes lack passing evidence")
+    report.add_argument("--since-commits", type=int, default=10, metavar="N",
+                        help="rank blast radius for files changed in the last N commits (default 10)")
 
     mcp = commands.add_parser("mcp", help="serve read-only MCP tools over stdio")
     mcp.add_argument("--database", type=Path, help="single-file store")
@@ -85,6 +93,14 @@ def main(argv=None):
                 print(json.dumps(rows[0] if rows else None, separators=(",", ":"), ensure_ascii=True))
                 return 0 if rows else 1
             print(json.dumps(rows, indent=2, ensure_ascii=True))
+        elif args.command == "report":
+            if args.since_commits < 1:
+                raise ValueError("--since-commits must be positive")
+            with connect(db_path, read_only=True) as db:
+                summary = build_report(db, args.since_commits)
+            print(render_markdown(summary) if args.format == "markdown" else json.dumps(summary, indent=2))
+            if args.fail_on_unverified and summary["unverified_changes"]:
+                return 3
         elif args.command == "mcp":
             with connect(db_path, read_only=True) as db:
                 serve(db, sys.stdin.buffer, sys.stdout.buffer)
